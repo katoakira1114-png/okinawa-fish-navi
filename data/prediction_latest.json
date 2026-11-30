@@ -1,9 +1,9 @@
 {
  "status": {
   "updateStatus": "正常完了",
-  "updateTimeDetail": "2026-11-30 07:13",
+  "updateTimeDetail": "2026-11-30 09:40",
   "activeModel": "自動",
-  "serverTime": "2026-11-30T07:13:07.911433"
+  "serverTime": "2026-11-30T09:40:56.778953"
  },
  "leadDates": {
   "1": "2026-12-01",
@@ -67775,111 +67775,111 @@
   ]
  },
  "accuracySummary": {
-  "periodLabel": "答え合わせループ実測 (起点 2026-09-14〜2026-11-20, 当時の天気予報のみで予測)",
+  "periodLabel": "答え合わせループ実測 (起点 2026-09-21〜2026-11-27, 当時の天気予報のみで予測)",
   "isReconstructed": false,
   "note": "v3モデル(LightGBM)。mapePct=誤差の中央値%、confMapePct=取引5千円以上のロットの平均誤差%、coveragePct=実績が80%区間に入った割合。",
   "byLead": {
    "1": {
     "lobster": {
-     "coveragePct": 78.0,
-     "mapePct": 15.9,
-     "confMapePct": 23.2,
-     "maeYen": 1205,
-     "n": 341,
+     "coveragePct": 78.1,
+     "mapePct": 15.6,
+     "confMapePct": 23.7,
+     "maeYen": 1225,
+     "n": 343,
      "label": "🦞 イセエビ類 (1日先)"
     },
     "reef": {
-     "coveragePct": 75.9,
-     "mapePct": 16.5,
-     "confMapePct": 20.5,
-     "maeYen": 207,
-     "n": 1625,
+     "coveragePct": 76.6,
+     "mapePct": 15.2,
+     "confMapePct": 19.3,
+     "maeYen": 195,
+     "n": 1820,
      "label": "🐠 高級地物 (1日先)"
     },
     "pelagic": {
-     "coveragePct": 79.2,
-     "mapePct": 15.8,
-     "confMapePct": 21.8,
-     "maeYen": 137,
-     "n": 418,
+     "coveragePct": 82.1,
+     "mapePct": 13.8,
+     "confMapePct": 19.2,
+     "maeYen": 132,
+     "n": 542,
      "label": "🐟 回遊魚他 (1日先)"
     }
    },
    "3": {
     "lobster": {
-     "coveragePct": 76.0,
-     "mapePct": 16.8,
-     "confMapePct": 23.5,
-     "maeYen": 1333,
+     "coveragePct": 76.6,
+     "mapePct": 15.8,
+     "confMapePct": 23.4,
+     "maeYen": 1240,
      "n": 334,
      "label": "🦞 イセエビ類 (3日先)"
     },
     "reef": {
-     "coveragePct": 75.3,
-     "mapePct": 16.9,
-     "confMapePct": 21.3,
-     "maeYen": 215,
-     "n": 1590,
+     "coveragePct": 75.9,
+     "mapePct": 15.7,
+     "confMapePct": 20.0,
+     "maeYen": 201,
+     "n": 1784,
      "label": "🐠 高級地物 (3日先)"
     },
     "pelagic": {
-     "coveragePct": 78.7,
-     "mapePct": 16.7,
-     "confMapePct": 22.6,
+     "coveragePct": 82.0,
+     "mapePct": 15.3,
+     "confMapePct": 19.9,
      "maeYen": 138,
-     "n": 408,
+     "n": 534,
      "label": "🐟 回遊魚他 (3日先)"
     }
    },
    "5": {
     "lobster": {
-     "coveragePct": 77.0,
-     "mapePct": 17.4,
-     "confMapePct": 23.6,
-     "maeYen": 1170,
-     "n": 318,
+     "coveragePct": 77.2,
+     "mapePct": 16.5,
+     "confMapePct": 23.9,
+     "maeYen": 1216,
+     "n": 311,
      "label": "🦞 イセエビ類 (5日先)"
     },
     "reef": {
-     "coveragePct": 74.2,
-     "mapePct": 17.4,
-     "confMapePct": 21.3,
-     "maeYen": 217,
-     "n": 1513,
+     "coveragePct": 75.1,
+     "mapePct": 16.2,
+     "confMapePct": 20.1,
+     "maeYen": 206,
+     "n": 1707,
      "label": "🐠 高級地物 (5日先)"
     },
     "pelagic": {
-     "coveragePct": 77.6,
-     "mapePct": 18.2,
-     "confMapePct": 23.9,
-     "maeYen": 141,
-     "n": 388,
+     "coveragePct": 79.9,
+     "mapePct": 15.8,
+     "confMapePct": 21.0,
+     "maeYen": 142,
+     "n": 517,
      "label": "🐟 回遊魚他 (5日先)"
     }
    },
    "7": {
     "lobster": {
-     "coveragePct": 75.9,
-     "mapePct": 17.6,
-     "confMapePct": 24.3,
-     "maeYen": 1187,
-     "n": 307,
+     "coveragePct": 78.0,
+     "mapePct": 16.6,
+     "confMapePct": 24.5,
+     "maeYen": 1184,
+     "n": 305,
      "label": "🦞 イセエビ類 (7日先)"
     },
     "reef": {
-     "coveragePct": 72.2,
-     "mapePct": 17.4,
-     "confMapePct": 22.3,
-     "maeYen": 221,
-     "n": 1476,
+     "coveragePct": 72.1,
+     "mapePct": 16.5,
+     "confMapePct": 21.3,
+     "maeYen": 215,
+     "n": 1661,
      "label": "🐠 高級地物 (7日先)"
     },
     "pelagic": {
-     "coveragePct": 76.7,
-     "mapePct": 17.6,
-     "confMapePct": 23.5,
-     "maeYen": 148,
-     "n": 378,
+     "coveragePct": 79.6,
+     "mapePct": 15.7,
+     "confMapePct": 20.7,
+     "maeYen": 145,
+     "n": 506,
      "label": "🐟 回遊魚他 (7日先)"
     }
    }
